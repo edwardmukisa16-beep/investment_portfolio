@@ -1,0 +1,8 @@
+name,type,weight,price,coupon,yield_pct,maturity_years,wht,annual_dps,eps,assumed_vol,day_volume
+364-day T-bill,bill,0.10,,,14.99,1.00,0.20,,,0.02,
+3Y bond (Sep 2029),bond,0.20,,12,15.90,2.78,0.20,,,0.06,
+10Y bond (May 2037),bond,0.30,,16,17.00,10.46,0.10,,,0.11,
+20Y bond (Aug 2046),bond,0.10,,15,17.75,19.72,0.10,,,0.14,
+Stanbic Uganda (SBU),equity,0.12,105.27,,,,,8.50,13.07,0.25,158500
+MTN Uganda (MTNU),equity,0.12,442.78,,,,,34.50,32.80,0.25,22000
+Airtel Uganda,equity,0.06,177.00,,,,,9.73,,0.28,37875
